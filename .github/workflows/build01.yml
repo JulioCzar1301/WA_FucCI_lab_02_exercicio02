@@ -1,4 +1,4 @@
-name: Build V1
+name: Build V0.1
 on: push
 jobs:
  deploy:
